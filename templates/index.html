@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="card">
+        <form action="/login" method="post">
+            <label for="nm">Enter Name:</label>
+            <input type="text" id="nm" name="nm" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
